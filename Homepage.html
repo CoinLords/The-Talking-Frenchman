@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>The Talking Frenchman</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+<!DOCTYPE html>
+<html>
+<head>
+<title>The Talking Frenchman</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Karma">
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: "Karma", sans-serif}
+.bar-block .bar-item {padding:20px}
+</style>
+</head>
+<body>
+
+<!-- Sidebar-->
+<nav class="sidebar bar-block card top xlarge animate-left" style="display:none;z-index:2;width:40%;min-width:300px" id="mySidebar">
+  <a href="javascript:void(0)" onclick="close()"
+  class="bar-item button">Close Menu</a>
+  <a href="Homepage.html" onclick="close()" class="bar-item button">Homepage</a>
+  <a href="About.html" onclick="close()" class="bar-item button">About</a>
+</nav>
+
+<!-- Top menu -->
+<div class="top">
+  <div class="white xlarge" style="max-width:1200px;margin:auto">
+    <div class="button padding-16 left" onclick="open()">☰</div>
+    <div class="left padding-16">The Talking Frenchman - By Eliot Ravn-Charoy</div>
+    <div class="center padding-16"></div>
+  </div>
+</div>
+  
+<div class="main content padding" style="max-width:1200px;margin-top:100px">
+
+  <!-- First Photo Grid-->
+  <div class="row-padding padding-16 center" id="News">
+    <div class="quarter">
+      <img src="Images/Alien.png" alt="Alien" style="width:100%">
+      <h3>Alien Attack?!</h3>
+      <p>Evil Aliens are rampaging the countryside of east western checkoslovakia. Experts claim the world is "hella doomed bro, we lwky cooked ngl" more at 8.</p>
+    </div>
+    <div class="quarter">
+      <img src="Images/Ghost.png" alt="Ghost" style="width:100%">
+      <h3>My guy got a pretty cool ghost costume</h3>
+      <p>I wonder what his opinion is on specific oppressed minorities?</p>
+    </div>
+    <div class="quarter">
+      <img src="Images/tactical-breach-wizards.jpg" alt="Tactical Breach Wizards" style="width:100%">
+      <h3>Tactical Breach Wizards, A Modern Masterpiece</h3>
+      <p>The 2024 awardwinning turn-based strategy-game expands on the XCOM formula, while imposing an enjoyable and story-rich experience.</p>
+      <p>You should play it NOW.</p>
+    </div>
+    <div class="quarter">
+      <img src="Images/Faded.png" alt="Faded" style="width:100%">
+      <h3>BREAKING NEWS: Bro got faded</h3>
+      <p>Local student got faded by his friend in the middle of his math lecture, he highkey sharp tho now.</p>
+      <p>"It was like 3$" he proclaims.</p>
+    </div>
+  </div>
+  
+  <!-- Second Photo Grid-->
+  <div class="row-padding padding-16 center">
+    <div class="quarter">
+      <img src="Images/Invisigal.png" alt="Invisigal" style="width:100%">
+      <h3>My lovely Wife</h3>
+      <p>This is Invisigal, she is my dear wife and I love her with all my heart. She is perfect and can do no wrong and I will accept no best girl slander.</p>
+    </div>
+    <div class="quarter">
+      <img src="Images/Dog.png" alt="Dog" style="width:100%">
+      <h3>HEARTBREAKING: Dog stuck in box</h3>
+      <p>Once again, a little puppy dog has gotten stuck in a box, she is very lonely and sad, send money pls.</p>
+      <p>"Woof" - Dog proclaims.</p>
+    </div>
+    <div class="quarter">
+      <img src="Images/Mega Knight.png" alt="Mega Knight" style="width:100%">
+      <h3>Evo Mega Knight Terrorizes Midladder</h3>
+      <p>Evo Mega "The Midladder Menace" Knight has continued his rampage on the Clash Royal arena, seen typically dominating Hog 2.6 players. </p>
+    </div>
+    <div class="quarter">
+      <img src="Images/Outer Wilds.png" alt="Outer Wilds" style="width:100%">
+      <h3>NEW REPORTS: INFINITE TIME LOOP?</h3>
+      <p>Some experts theorize that we may be in a timeloop lasting between 15 and 24 minutes, because it would be a funny reference to Outer Wilds.</p>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="center padding-32">
+    <div class="bar">
+      <a href="#" class="bar-item button hover-black">«</a>
+      <a href="#" class="bar-item black button">1</a>
+      <a href="#" class="bar-item button hover-black">2</a>
+      <a href="#" class="bar-item button hover-black">3</a>
+      <a href="#" class="bar-item button hover-black">4</a>
+      <a href="#" class="bar-item button hover-black">»</a>
+    </div>
+  </div>
+
+<!-- End page content -->
+</div>
+
+<script>
+// Script to open and close sidebar
+function open() {
+  document.getElementById("mySidebar").style.display = "block";
+}
+ 
+function close() {
+  document.getElementById("mySidebar").style.display = "none";
+}
